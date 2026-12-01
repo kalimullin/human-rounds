@@ -1,0 +1,237 @@
+/* Home page, flat restyle. Loaded after landing-redesign.css on the landing page only
+   (everything is scoped to body.lu, so docs, blog and the legal pages keep their look).
+   One type family (Commissioner, 400/600), one neutral surface (#f5f4f3), black on white,
+   hairlines at 10% black, radius 8 for cards, 24 for the big blocks, pills for buttons.
+   Layout: text column 1120px, cards and media 1280px, so cards stick out 80px on each side. */
+
+body.lu{
+  --paper:#fff;--paper-deep:#f5f4f3;--surface:#f5f4f3;
+  --ink:#000;--title-ink:#000;--rd-ink:#000;
+  --muted:rgba(0,0,0,.55);--line:rgba(0,0,0,.1);
+  --accent:#874f2e;--accent-deep:#874f2e;--slate:#556b82;
+  --wrap:1280px;--text:1120px;--inset:80px;
+  --rd-main:56px;--rd-sub:56px;--rd-aux:40px;
+  --lu-underline:rgba(0,0,0,.25);
+  background:#fff;color:#000;
+  font-family:"Commissioner",system-ui,sans-serif;font-size:18px;line-height:28px;
+}
+body.lu button,body.lu select,body.lu input{font-family:inherit}
+
+/* links: thin quiet underline, as in the design */
+body.lu a{text-decoration-line:underline;text-decoration-color:var(--lu-underline);text-decoration-thickness:.025em;text-underline-offset:.25em}
+body.lu a:hover{color:#000;text-decoration-color:rgba(0,0,0,.6)}
+
+/* headings */
+body.lu h1,body.lu h2,body.lu h3{color:#000;font-weight:600;letter-spacing:-.025em;text-wrap:balance}
+body.lu h1{font-size:68px;line-height:64px;letter-spacing:-1.6px;max-width:780px;margin:0}
+body.lu h2,body.lu .stories-title{font-size:56px;line-height:64px;letter-spacing:-1.6px;font-weight:600;max-width:760px;margin:0}
+body.lu h3{font-size:21px;line-height:24px;letter-spacing:0;margin:0}
+
+/* header: same 1120 column as the text */
+body.lu .site-header{width:min(var(--text),calc(100% - 64px));min-height:72px;padding:0}
+body.lu .brand{font-size:21px;font-weight:600;letter-spacing:-.01em;text-decoration:none;gap:10px}
+body.lu .brand img{width:56px;height:56px}
+body.lu .site-nav{gap:26px}
+body.lu .site-nav a,body.lu .site-actions a{font-size:18px;font-weight:400;color:#000;text-decoration:none}
+body.lu .language-select{font:400 18px "Commissioner",system-ui,sans-serif;color:#000}
+
+/* section skeleton: heading sits on the text column, content on the wide one */
+body.lu .public-wrap{width:min(var(--wrap),calc(100% - 64px))}
+body.lu .section-intro{max-width:none;margin:0;padding-inline:var(--inset)}
+body.lu .section-intro p{font-size:21px;line-height:32px;color:#000;margin:12px 0 0;max-width:none}
+
+/* hero */
+body.lu .hero{display:block;padding:56px 0 0}
+body.lu .hero-copy{padding-inline:var(--inset);max-width:none}
+body.lu .hero-lead{font-size:21px;line-height:32px;color:#000;max-width:940px;margin:24px 0 0}
+body.lu .hero-links{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin:40px 0 56px}
+body.lu .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:8px 28px;border-radius:999px;font-size:18px;line-height:32px;font-weight:400;text-decoration:none;white-space:nowrap;border:1px solid transparent}
+body.lu .hero-links a.btn--primary,body.lu .invitations-section .invite-card:first-child .invite-links a:first-child{background:#000;color:#fff;border-color:#000}
+body.lu .hero-links a.btn--outline{background:transparent;color:#000;border:1px solid var(--line);font-size:18px;font-weight:400}
+body.lu .btn--outline:hover{background:var(--paper-deep)}
+body.lu .hero-link-quiet{margin-left:8px;font-size:18px;font-weight:400;color:#000;text-decoration:none}
+body.lu .hero-shots{margin:0}
+body.lu .hero-shot{border:0;border-radius:24px;background:var(--paper-deep);box-shadow:none;overflow:hidden}
+body.lu .hero-shot img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+
+/* what it does */
+body.lu .system-section{background:transparent;padding-block:56px}
+body.lu .system-section .section-intro{max-width:none;margin:0}
+body.lu .system-flow--tiles{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:40px 0 0}
+body.lu .system-flow--tiles li{background:var(--paper-deep);border:0;border-radius:8px;padding:28px 26px 32px}
+body.lu .flow-icon{width:40px;height:40px;margin-bottom:22px}
+body.lu .system-flow h3{font-size:21px;line-height:24px;margin:0 0 12px;max-width:none}
+body.lu .system-flow h3 a,body.lu .kanban-cards h4 a{color:#000;text-decoration-color:var(--lu-underline)}
+body.lu .system-flow p{font-size:18px;line-height:28px;color:#000;margin:0}
+
+/* connectors */
+body.lu .network-section{padding-block:0 56px}
+body.lu .network-section .section-intro h2{max-width:760px}
+body.lu .conn{padding-inline:var(--inset);margin-top:40px}
+body.lu .conn-bar{border-bottom:1px solid var(--line);align-items:flex-end}
+body.lu .conn-tabs{gap:0 24px}
+body.lu .conn-tabs [role="tab"]{font-size:18px;line-height:28px;font-weight:400;color:#000;padding:12px 0 13px;border-bottom-width:1px}
+body.lu .conn-tabs [role="tab"][aria-selected="true"]{font-weight:600;border-bottom-color:#000}
+body.lu .conn-country{font-size:18px;gap:12px}
+body.lu .conn-country-select{font-size:18px;font-weight:400;padding:12px 24px 13px 34px;border-bottom-width:1px}
+body.lu .conn-panel{padding-top:16px}
+body.lu .conn-table{font-size:18px}
+body.lu .conn-name-wrap{font-weight:500;gap:16px}
+body.lu .conn-what{line-height:28px;max-width:none}
+@media(min-width:761px){
+  body.lu .conn-table{table-layout:fixed}
+  body.lu .conn-table th:nth-child(1){width:320px}
+  body.lu .conn-table th:nth-child(3){width:225px}
+  body.lu .conn-table thead th{font-size:18px;line-height:28px;font-weight:400;color:var(--muted);padding:16px 16px 12px 0}
+  body.lu .conn-table tbody th,body.lu .conn-table tbody td{padding:16px 16px 16px 0;border-top:1px solid var(--line);line-height:28px}
+}
+@media(max-width:760px){
+  body.lu .conn-table tr{border-top:1px solid var(--line)}
+  body.lu .conn-name-wrap{font-weight:500}
+  body.lu .conn-what{color:var(--muted)}
+  body.lu .conn-name{white-space:normal}
+  body.lu .conn-badge{font-size:16px;gap:8px}
+  body.lu .conn-name-wrap{font-size:17px}
+}
+body.lu .conn-badge{font-weight:400;gap:10px}
+body.lu .conn-dot{width:10px;height:10px}
+body.lu .conn-badge--progress .conn-dot{background:transparent;border:1.5px solid #000}
+
+/* dark comparison block */
+body.lu .band--dark{background:#000;color:#fff;border-radius:24px;padding:56px 0 72px}
+body.lu .band--dark .market-section{padding-block:0}
+body.lu .band--dark h2{color:#f5f4f3;max-width:760px;margin:0}
+body.lu .market-section h2{padding-inline:var(--inset);margin-bottom:0}
+body.lu .comparison-grid{gap:40px;margin-top:40px}
+body.lu .comparison-item h3,body.lu .band--dark h3 a{color:#f5f4f3;font-size:21px;line-height:24px;margin:0 0 14px}
+body.lu .band--dark a{text-decoration-color:rgba(245,244,243,.35)}
+body.lu .comparison-shot{background:var(--paper-deep);border:0;border-radius:8px;aspect-ratio:620/414}
+body.lu .comparison-item p{font-size:18px;line-height:28px;color:#f5f4f3;margin:18px 0 0;max-width:none;text-wrap:pretty}
+
+/* the next leap */
+body.lu .pitch-section{padding:120px 0 72px}
+body.lu .market-pitch{display:grid;grid-template-columns:580px minmax(0,540px);gap:0;padding:0 var(--inset);margin:0;background:transparent;border-radius:0}
+body.lu .market-pitch h2{max-width:420px}
+body.lu .market-pitch>div{display:flex;flex-direction:column;gap:16px}
+body.lu .market-pitch p{font-size:18px;line-height:28px;margin:0;color:#000}
+
+/* roadmap */
+body.lu .roadmap-section{padding-block:56px}
+body.lu .roadmap-section>.section-intro{margin:0}
+body.lu .kanban{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch;gap:12px;margin:40px 0 0;background:transparent;border:0;border-radius:0;overflow:visible}
+body.lu .kanban-column{height:auto;max-height:none;border:0;border-radius:8px;background:var(--paper-deep);padding:28px 26px 32px;overflow:visible}
+body.lu .kanban-column--live{grid-column:1/-1;order:1}
+body.lu .kanban-column--prototyped{order:2}
+body.lu .kanban-column--planned{order:3;background:transparent;box-shadow:inset 0 0 0 1px var(--line)}
+body.lu .kanban-head{padding:0;border:0;margin-bottom:20px}
+body.lu .kanban-column h3{font-size:18px;line-height:24px;font-weight:600;text-transform:none;letter-spacing:0;gap:10px}
+body.lu .status-dot{width:10px;height:10px}
+body.lu .kanban-column--prototyped .status-dot{background:var(--slate)}
+body.lu .kanban-column--planned .status-dot{background:transparent;border:1.5px solid rgba(0,0,0,.45)}
+body.lu .kanban-cards{display:block;padding:0;overflow:visible;gap:0}
+body.lu .kanban-column--live .kanban-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:32px}
+body.lu .kanban-cards li{display:block;padding:12px 0;border-radius:0;border-top:1px solid var(--line)}
+body.lu .kanban-cards li:has(a):hover{background:transparent}
+body.lu .task-glyph{display:none}
+body.lu .kanban-cards h4{font-size:18px;line-height:28px;font-weight:400;margin:0}
+body.lu .kanban-cards h4 a{text-decoration:none}
+body.lu .kanban-cards h4 a:hover{text-decoration:underline}
+
+/* use cases */
+body.lu .stories-block{margin:0;padding-top:112px}
+body.lu .stories-title{padding-inline:var(--inset)}
+body.lu .roadmap-stories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:40px;align-items:stretch}
+body.lu .story-card{background:var(--paper-deep);border:0;border-radius:8px;padding:28px 26px 32px;gap:12px}
+body.lu .story-card h3{font-size:21px;line-height:24px}
+body.lu .story-card .story-excerpt{font-size:18px;line-height:28px;margin:0;color:#000}
+
+/* latest updates */
+body.lu .updates-section{padding-block:56px}
+body.lu .updates-list{max-width:none;margin:40px 0 0;padding:0 var(--inset);list-style:none}
+body.lu .updates-item{display:grid;grid-template-columns:240px minmax(0,1fr);gap:32px;padding:24px 0;border-top:1px solid var(--line)}
+body.lu .updates-item:first-child{padding-top:24px;border-top:1px solid var(--line)}
+body.lu .updates-item:last-child{border-bottom:1px solid var(--line)}
+body.lu .updates-date{font-size:18px;line-height:28px;font-weight:400;color:var(--muted)}
+body.lu .updates-item p{font-size:18px;line-height:28px;margin:0}
+body.lu .updates-item b{font-weight:600}
+body.lu .updates-item a{text-decoration-color:var(--lu-underline)}
+
+/* who this is for: one grey panel, white cards inside */
+body.lu .invitations-section{background:transparent;padding-block:56px}
+body.lu .invitations-section>.public-wrap{background:var(--paper-deep);border-radius:24px;padding:72px var(--inset) 80px}
+body.lu .invitations-section .section-intro{padding-inline:0}
+body.lu .invite-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:40px;background:transparent;border:0;border-radius:0;overflow:visible}
+body.lu .invite-card{background:#fff;border:0;border-radius:8px;padding:28px 26px 32px;gap:12px}
+body.lu .invite-card h3{font-size:21px;line-height:24px;max-width:none}
+body.lu .invite-card p,body.lu .invite-facts li{font-size:18px;line-height:28px;color:#000;margin:0}
+body.lu .invite-facts li{font-size:16px;line-height:24px;color:rgba(0,0,0,.7);padding-left:16px;text-wrap:wrap}
+body.lu .invite-links{margin-top:auto;padding-top:12px;gap:8px}
+body.lu .invite-links a{display:inline-flex;align-items:center;min-height:48px;padding:8px 28px;border-radius:999px;border:1px solid var(--line);font-size:18px;line-height:32px;font-weight:400;text-decoration:none;color:#000}
+
+/* contact: black panel */
+body.lu .contact-section{width:auto;max-width:none;margin:56px 0 0;background:#000;color:#fff;border-radius:24px;padding:104px max(32px,calc((100% - var(--text))/2))}
+body.lu .contact-section h2{color:#fff}
+body.lu .contact-section p{font-size:21px;line-height:32px;color:rgba(255,255,255,.8);max-width:780px;margin:24px 0 0}
+body.lu .contact-links{display:flex;flex-wrap:wrap;gap:12px;margin:40px 0 0;padding:0;list-style:none}
+body.lu .contact-links a{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:8px 28px;border-radius:999px;border:1px solid rgba(255,255,255,.35);font-size:18px;line-height:32px;font-weight:400;text-decoration:none;color:#fff}
+body.lu .contact-links li:first-child a{background:#fff;color:#000;border-color:#fff}
+body.lu .contact-links img{width:22px;height:22px;filter:invert(1)}
+body.lu .contact-links li:first-child img{filter:none}
+
+/* footer (shared script, styled here for the landing page only) */
+body.lu .public-footer{background:#fff;color:#000;font-family:"Commissioner",system-ui,sans-serif}
+body.lu .public-footer__inner{width:min(var(--text),calc(100% - 64px));padding-block:40px 56px;gap:16px 32px;font-size:16px;line-height:24px}
+body.lu .public-footer,body.lu .public-footer a{color:#000}
+body.lu .public-footer a{text-decoration:none}
+body.lu .public-footer a:hover{text-decoration:underline}
+body.lu .public-footer__credit,body.lu .public-footer__credit a{color:rgba(0,0,0,.55)}
+body.lu .public-footer__credit a{text-decoration:underline;text-decoration-color:var(--lu-underline)}
+body.lu .public-footer nav{gap:12px 28px}
+body.lu .public-footer__projects span{color:rgba(0,0,0,.55)}
+body.lu .public-footer .public-footer__projects{gap:12px 24px}
+
+/* narrower screens */
+@media(max-width:1359px){body.lu{--inset:40px}}
+@media(max-width:1180px){
+  body.lu .system-flow--tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+  body.lu .kanban-column--live .kanban-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  body.lu .roadmap-stories,body.lu .invite-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  body.lu .market-pitch{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+}
+@media(max-width:900px){
+  body.lu{--inset:0px}
+  body.lu h1{font-size:48px;line-height:48px;letter-spacing:-1.2px}
+  body.lu h2,body.lu .stories-title{font-size:40px;line-height:44px;letter-spacing:-1px}
+  body.lu .kanban{grid-template-columns:1fr}
+  body.lu .kanban-column--live .kanban-cards{grid-template-columns:1fr}
+  body.lu .comparison-grid{grid-template-columns:1fr;gap:32px}
+  body.lu .market-pitch{grid-template-columns:1fr;gap:28px}
+  body.lu .pitch-section{padding:72px 0 40px}
+  body.lu .stories-block{padding-top:72px}
+  body.lu .updates-item{grid-template-columns:1fr;gap:4px}
+  body.lu .invitations-section>.public-wrap{padding:48px 24px 32px}
+  body.lu .invitations-section>.public-wrap .section-intro{padding-inline:0}
+  body.lu .contact-section{padding:72px 32px}
+  body.lu .band--dark{padding:40px 0 48px}
+  body.lu .band--dark .market-section{padding-inline:0}
+}
+@media(max-width:760px){
+  body.lu .site-header{width:calc(100% - 32px)}
+  body.lu .brand{font-size:17px;gap:8px}
+  body.lu .brand img{width:44px;height:44px}
+  body.lu .site-nav a,body.lu .public-menu>summary{font-size:18px}
+}
+@media(max-width:640px){
+  body.lu .hero{padding-top:24px}
+  body.lu .hero-shot img{aspect-ratio:4/3;object-position:82% 45%}
+  body.lu .hero-links{gap:12px;margin-bottom:40px}
+  body.lu .hero-shot{border-radius:16px}
+  body.lu .system-flow--tiles,body.lu .roadmap-stories,body.lu .invite-grid{grid-template-columns:1fr}
+  body.lu .system-section,body.lu .roadmap-section,body.lu .updates-section,body.lu .invitations-section{padding-block:40px}
+  body.lu .invitations-section>.public-wrap{border-radius:16px;width:calc(100% - 32px);padding:40px 12px 12px}
+  body.lu .invitations-section>.public-wrap .section-intro{padding-inline:12px}
+  body.lu .band--dark{border-radius:16px}
+  body.lu .contact-section{border-radius:16px;padding:56px 24px;margin-top:40px}
+  body.lu .contact-links a{width:100%;justify-content:flex-start}
+  body.lu .public-footer__inner{width:calc(100% - 48px)}
+}
