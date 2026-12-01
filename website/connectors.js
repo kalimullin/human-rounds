@@ -276,6 +276,21 @@
       ? iconSrc('flag-' + state.country.toLowerCase())
       : iconSrc('globe');
     countryWrap.querySelector('.conn-country-label').textContent = t('connCountry');
+    fitCountry();
+  }
+
+  // A native select is as wide as its longest option; this makes it as wide as
+  // the country that is picked. CSS reads --fit-w (and ignores it on a phone).
+  var fitCtx = null;
+  function fitCountry() {
+    var opt = selectEl.options[selectEl.selectedIndex];
+    if (!opt) return;
+    var cs = window.getComputedStyle(selectEl);
+    fitCtx = fitCtx || document.createElement('canvas').getContext('2d');
+    fitCtx.font = cs.fontStyle + ' ' + cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily;
+    var w = fitCtx.measureText(opt.textContent).width +
+      parseFloat(cs.paddingLeft) + parseFloat(cs.paddingRight) + 2;
+    selectEl.style.setProperty('--fit-w', Math.ceil(w) + 'px');
   }
 
   function render() {
@@ -348,6 +363,7 @@
       render();
     });
     window.addEventListener('human-rounds:language', render);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitCountry);
 
     var cf = codeOf(document.body.getAttribute('data-cf-country'));
     state.country = cf || DEFAULT_COUNTRY;
