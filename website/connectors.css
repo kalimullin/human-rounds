@@ -55,6 +55,7 @@
   font-weight: 500;
   color: var(--rd-ink, #1a1714);
   cursor: pointer;
+  width: var(--fit-w, auto);
 }
 
 .conn-panel { padding-top: 8px; }
