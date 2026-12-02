@@ -61,7 +61,8 @@ body.lu .system-flow--tiles{grid-template-columns:repeat(4,minmax(0,1fr));gap:12
 body.lu .system-flow--tiles li{background:var(--paper-deep);border:0;border-radius:8px;padding:28px 26px 32px}
 body.lu .flow-icon{width:40px;height:40px;margin-bottom:22px}
 body.lu .system-flow h3{font-size:21px;line-height:24px;margin:0 0 12px;max-width:none}
-body.lu .system-flow h3 a,body.lu .kanban-cards h4 a{color:#000;text-decoration-color:var(--lu-underline)}
+body.lu .system-flow h3 a,body.lu .kanban-cards h4 a{color:#000;text-decoration-line:underline;text-decoration-color:var(--lu-underline);text-decoration-thickness:.025em;text-underline-offset:.25em}
+body.lu .system-flow h3 a:hover,body.lu .kanban-cards h4 a:hover{color:#000;text-decoration-color:rgba(0,0,0,.6)}
 body.lu .system-flow p{font-size:18px;line-height:28px;color:#000;margin:0}
 
 /* connectors */
@@ -130,12 +131,10 @@ body.lu .kanban-column--prototyped .status-dot{background:var(--slate)}
 body.lu .kanban-column--planned .status-dot{background:transparent;border:1.5px solid rgba(0,0,0,.45)}
 body.lu .kanban-cards{display:block;padding:0;overflow:visible;gap:0}
 body.lu .kanban-column--live .kanban-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:32px}
-body.lu .kanban-cards li{display:block;padding:12px 0;border-radius:0;border-top:1px solid var(--line)}
+body.lu .kanban-cards li{display:block;padding:12px 0;border-radius:0;border:0}
 body.lu .kanban-cards li:has(a):hover{background:transparent}
 body.lu .task-glyph{display:none}
 body.lu .kanban-cards h4{font-size:18px;line-height:28px;font-weight:400;margin:0}
-body.lu .kanban-cards h4 a{text-decoration:none}
-body.lu .kanban-cards h4 a:hover{text-decoration:underline}
 
 /* use cases */
 body.lu .stories-block{margin:0;padding-top:112px}
@@ -239,4 +238,22 @@ body.lu .public-footer .public-footer__projects{gap:12px 24px}
   body.lu .contact-section{border-radius:16px;padding:56px 24px;margin-top:40px}
   body.lu .contact-links a{width:100%;justify-content:flex-start}
   body.lu .public-footer__inner{width:calc(100% - 48px)}
+}
+
+/* three pillars: patient / hospital / staff (Luma-style value blocks) */
+body.lu .pillars{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+body.lu .pillar{background:var(--paper-deep);border:0;border-radius:8px;padding:28px 26px 32px;display:flex;flex-direction:column}
+body.lu .pillar h3{font-size:21px;line-height:24px;margin:0 0 16px;max-width:none}
+body.lu .pillar ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+body.lu .pillar li{font-size:18px;line-height:28px;color:#000;margin:0}
+
+/* staff videos: hidden until the first video exists, then 16:9 frames */
+body.lu .voices-section{padding-block:56px}
+body.lu .voices-section[hidden]{display:none}
+body.lu .voices-grid{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+body.lu .voice{display:flex;flex-direction:column;gap:12px}
+body.lu .voice-frame,body.lu .voice video{aspect-ratio:16/9;width:100%;border-radius:8px;background:var(--paper-deep);object-fit:cover}
+body.lu .voice p{font-size:18px;line-height:28px;color:#000;margin:0}
+@media(max-width:900px){
+  body.lu .pillars,body.lu .voices-grid{grid-template-columns:1fr}
 }

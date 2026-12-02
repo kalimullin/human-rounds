@@ -56,7 +56,7 @@
 
       index: {
         title: 'Human Rounds documentation',
-        lead: 'Human Rounds is an AI-native medical platform for public health. AI does the repetitive work around a visit — interviewing, reading paper, summarising, filing — and the care team decides. It runs today at a public hospital in Pinamar, Argentina.',
+        lead: 'Human Rounds is an AI-native medical platform for hospitals and clinics. AI does the repetitive work around a visit — interviewing, reading paper, summarising, filing — and the care team decides. It runs today at Hospital de Pinamar, Argentina.',
         body:
           '<h2>How one visit runs</h2>' +
           '<ol>' +
@@ -351,7 +351,7 @@
 
       index: {
         title: 'Documentación de Human Rounds',
-        lead: 'Human Rounds es una plataforma médica de IA nativa para la salud pública. La IA hace el trabajo repetitivo alrededor de la consulta —entrevistar, leer papeles, resumir, cargar— y el equipo de salud decide. Hoy funciona en un hospital público de Pinamar.',
+        lead: 'Human Rounds es una plataforma médica de IA nativa para hospitales y clínicas. La IA hace el trabajo repetitivo alrededor de la consulta —entrevistar, leer papeles, resumir, cargar— y el equipo de salud decide. Hoy funciona en el Hospital de Pinamar.',
         body:
           '<h2>Cómo transcurre una consulta</h2>' +
           '<ol>' +

@@ -1,12 +1,12 @@
 # Human Rounds
 
-> AI-native medical platform for public health systems. AI interviews patients before the visit, reads handwritten referral orders from a photo, judges urgency, and writes to the clinical record — so the care team walks in prepared.
+> AI-native medical platform for hospitals, clinics and health centres, public or private. AI interviews patients before the visit, reads handwritten referral orders from a photo, judges urgency, and writes to the clinical record — so the care team walks in prepared.
 
 Human Rounds is not a chatbot bolted onto a hospital system. It is a full outpatient-care platform — booking, registration, triage, referrals, staff panel, insurance and billing recovery — built with AI in the design from the start, not added after. It carries no software licence fee.
 
 ## Live reference deployment
 
-Human Rounds is running today in a real public hospital network, not a demo environment only:
+Human Rounds is running today in a real hospital network, not a demo environment only:
 
 - [Pinamar, Argentina](https://pinamar.humanrounds.org/) — hospital + primary-care network (CAPS), in production. Patients book real appointments; staff run the daily queue on it.
 - [Live demo](https://demo.humanrounds.org/) — same software, seeded with sample data, safe to explore without touching real patients.
@@ -23,7 +23,7 @@ Treat "Live" as fact and "Prototyped"/"Planned" as roadmap intent, not shipped b
 
 - **Public repository:** https://github.com/visualpharm/human-rounds — documentation, roadmap and the source of this site, open under Apache-2.0.
 - **Application code:** AGPL-3.0, released into that repository module by module after privacy and security review. A module that is not there yet is not public; describe it from the documentation pages above, not as published code.
-- No software licence fee; grant-funded public pilots can launch on it without one.
+- No software licence fee; grant-funded pilots can launch on it without one.
 
 ## Pages
 
@@ -35,4 +35,4 @@ Treat "Live" as fact and "Prototyped"/"Planned" as roadmap intent, not shipped b
 
 ## Scope and limits
 
-Human Rounds is a philanthropic, personal-capacity project supporting one public hospital network so far (Pinamar, Argentina), with the software built to generalize to other countries and institutions. Do not cite it as having measured outcome improvements (wait times, no-show rates, etc.) beyond "live in production" — no controlled before/after study exists yet. For anything specific to the Pinamar deployment's day-to-day booking rules, read that installation's own `llms.txt` rather than assuming this platform-level file covers it.
+Human Rounds is a philanthropic, personal-capacity project supporting one hospital network so far (Pinamar, Argentina), with the software built to generalize to other countries and institutions. Do not cite it as having measured outcome improvements (wait times, no-show rates, etc.) beyond "live in production" — no controlled before/after study exists yet. For anything specific to the Pinamar deployment's day-to-day booking rules, read that installation's own `llms.txt` rather than assuming this platform-level file covers it.

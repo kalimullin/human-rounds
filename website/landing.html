@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Human Rounds — AI-native medical platform for public health</title>
-  <meta name="description" content="Human Rounds, the AI-native medical platform for public health: AI interviews patients before the visit, reads handwritten referrals, and writes to the health record. Humans do the rounds. AI does the rest.">
+  <title>Human Rounds — AI-native medical platform for hospitals and clinics</title>
+  <meta name="description" content="Human Rounds, the AI-native medical platform for hospitals, clinics and health centres: AI interviews patients before the visit, reads handwritten referrals, and writes to the health record. Humans do the rounds. AI does the rest.">
   <meta name="theme-color" content="#f4f1ea">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="The AI-native medical platform for public health">
+  <meta property="og:title" content="The AI-native medical platform for hospitals and clinics">
   <meta property="og:description" content="Humans do the rounds. AI does the rest. AI interviews patients, reads handwritten referrals, judges urgency, and writes to the health record. No licence fee.">
   <meta property="og:url" content="https://humanrounds.org/">
   <meta property="og:image" content="https://humanrounds.org/web/human-rounds-public-preview.png?v=4">
@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Commissioner:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/web/landing.css?v=1115d">
-  <link rel="stylesheet" href="/web/connectors.css?v=1115c">
+  <link rel="stylesheet" href="/web/connectors.css?v=1201a">
   <link rel="stylesheet" href="/web/public-footer.css?v=1115">
   <script type="application/ld+json">
   {
@@ -29,14 +29,14 @@
     "name": "Human Rounds",
     "applicationCategory": "HealthApplication",
     "operatingSystem": "Web",
-    "description": "The AI-native medical platform for public health. Humans do the rounds. AI does the rest.",
+    "description": "The AI-native medical platform for hospitals, clinics and health centres. Humans do the rounds. AI does the rest.",
     "url": "https://humanrounds.org/",
     "isAccessibleForFree": true
   }
   </script>
   <link rel="stylesheet" href="/web/public-theme.css?v=1115">
   <link rel="stylesheet" href="/web/landing-redesign.css?v=1115b">
-  <link rel="stylesheet" href="/web/landing-unslop.css?v=1201b">
+  <link rel="stylesheet" href="/web/landing-unslop.css?v=1201c">
 </head>
 <body class="lu">
   <header class="site-header site-header--bilingual">
@@ -71,8 +71,8 @@
   <main>
     <section class="hero public-wrap">
       <div class="hero-copy">
-        <h1 data-i18n="heroTitle">The AI-native medical platform for public health</h1>
-        <p class="hero-lead" data-i18n-html data-i18n="heroLead">AI <a href="/docs/referral-orders">reads handwritten referral orders from a photo</a> and staff approve them in one click. Patients book online and on WhatsApp, and every approved visit <a href="/docs/health-record-handoff">goes to the public health record</a>. Live today in a public hospital in Argentina. The <a href="/docs/pre-consult-interview">AI interview before the visit</a> is a prototype. No licence fee.</p>
+        <h1 data-i18n="heroTitle">Operational AI for hospitals and clinics</h1>
+        <p class="hero-lead" data-i18n-html data-i18n="heroLead">Booking, <a href="/docs/referral-orders">referral orders</a> and <a href="/docs/health-record-handoff">health-record entry</a> are still done by hand. Human Rounds reads, routes and writes them, and your staff confirm every step. Live today at Hospital de Pinamar in Argentina. No licence fee.</p>
         <div class="hero-links">
           <a class="btn btn--primary" href="https://demo.humanrounds.org/" data-i18n="heroLinkDemo">Live demo</a>
           <a class="btn btn--outline" href="/docs" data-i18n="heroLinkDocs">Documentation</a>
@@ -88,44 +88,50 @@
     <section class="system-section" id="platform">
       <div class="public-wrap">
         <div class="section-intro">
-          <h2 data-i18n="flowTitle">What it does around each visit</h2>
-          <p data-i18n="flowIntro">Your existing health record stays the source of truth, and staff confirm every AI proposal.</p>
+          <h2 data-i18n="flowTitle">Paperwork delays care. Human Rounds takes it on.</h2>
+          <p data-i18n="flowIntro">Patients wait on the phone for a slot. Desk staff retype referral orders. Doctors open the record to find the visit is not there. Human Rounds does the typing, and staff confirm every step.</p>
         </div>
-        <ol class="system-flow system-flow--tiles">
-          <li>
-            <div class="flow-rail"><span class="flow-num">01</span></div>
-            <div class="flow-copy">
-              <img class="flow-icon" src="/web/icons/conversation.svg" alt="" width="40" height="40">
-              <h3><a href="/docs/pre-consult-interview" data-i18n="flowPatientTitle">Pre-visit interview</a></h3>
-              <p data-i18n="flowPatientText">The patient describes the problem in their own words; the AI asks follow-up questions and proposes an urgency for staff to confirm. Prototype.</p>
-            </div>
+        <ul class="pillars">
+          <li class="pillar">
+            <img class="flow-icon" src="/web/icons/conversation.svg" alt="" width="40" height="40">
+            <h3 data-i18n="pillarPatientTitle">Easier for the patient</h3>
+            <ul>
+              <li data-i18n="pillarPatientFact1">Find a service by typing 3 letters, in 10 languages</li>
+              <li data-i18n="pillarPatientFact2">Book on the website or on WhatsApp</li>
+              <li data-i18n="pillarPatientFact3">Over 100 services, over 80 doctors and 11 care sites in one place</li>
+            </ul>
           </li>
-          <li>
-            <div class="flow-rail"><span class="flow-num">02</span></div>
-            <div class="flow-copy">
-              <img class="flow-icon" src="/web/icons/stethoscope.svg" alt="" width="40" height="40">
-              <h3><a href="/docs/prepared-clinician" data-i18n="flowClinicianTitle">Today’s list for each doctor</a></h3>
-              <p data-i18n="flowClinicianText">Each doctor sees the day’s patients and their referral orders. Live in Pinamar. The AI summary on that list is a prototype.</p>
-            </div>
+          <li class="pillar">
+            <img class="flow-icon" src="/web/icons/network.svg" alt="" width="40" height="40">
+            <h3 data-i18n="pillarHospitalTitle">Better for the hospital</h3>
+            <ul>
+              <li data-i18n="pillarHospitalFact1">Every approved visit is written to the health record, and retried while it is down</li>
+              <li data-i18n="pillarHospitalFact2">Cancelled slots go to the waitlist</li>
+              <li data-i18n="pillarHospitalFact3">Reports on capacity, no-shows and cost recovery</li>
+            </ul>
           </li>
-          <li>
-            <div class="flow-rail"><span class="flow-num">03</span></div>
-            <div class="flow-copy">
-              <img class="flow-icon" src="/web/icons/network.svg" alt="" width="40" height="40">
-              <h3><a href="/docs/staff-panel" data-i18n="flowOpsTitle">One queue for the desk</a></h3>
-              <p data-i18n="flowOpsText">Requests arrive with the AI’s reading of the referral order, staff approve or reject them, and freed slots go to the waitlist. Live in Pinamar.</p>
-            </div>
+          <li class="pillar">
+            <img class="flow-icon" src="/web/icons/stethoscope.svg" alt="" width="40" height="40">
+            <h3 data-i18n="pillarStaffTitle">Lighter for the staff</h3>
+            <ul>
+              <li data-i18n="pillarStaffFact1">AI reads the referral order from a photo; staff approve in one click</li>
+              <li data-i18n="pillarStaffFact2">Each doctor opens today’s list already prepared</li>
+              <li data-i18n="pillarStaffFact3">Every read of clinical data is logged</li>
+            </ul>
           </li>
-          <li>
-            <div class="flow-rail"><span class="flow-num">04</span></div>
-            <div class="flow-copy">
-              <img class="flow-icon" src="/web/icons/soap-note.svg" alt="" width="40" height="40">
-              <h3><a href="/docs/health-record-handoff" data-i18n="flowRecordTitle">Each visit reaches the health record</a></h3>
-              <p data-i18n="flowRecordText">Approved appointments are written to the national health record and retried on their own while it is down. Live in Pinamar.</p>
-            </div>
-          </li>
-        </ol>
+        </ul>
       </div>
+    </section>
+
+    <section class="voices-section public-wrap" id="voices" hidden>
+      <div class="section-intro">
+        <h2 data-i18n="voicesTitle">In their own words</h2>
+      </div>
+      <ul class="voices-grid">
+        <li class="voice"><div class="voice-frame" aria-hidden="true"></div><p data-i18n="voice1Role">Appointments desk, Hospital de Pinamar</p></li>
+        <li class="voice"><div class="voice-frame" aria-hidden="true"></div><p data-i18n="voice2Role">Health secretariat, administration</p></li>
+        <li class="voice"><div class="voice-frame" aria-hidden="true"></div><p data-i18n="voice3Role">Hospital IT and training</p></li>
+      </ul>
     </section>
 
     <section class="network-section public-wrap" id="network">
@@ -230,7 +236,7 @@
         </div>
       </div>
       <div class="stories-block" id="stories">
-        <h3 class="stories-title" data-i18n="storiesTitle">Use cases</h3>
+        <h3 class="stories-title" data-i18n="storiesTitle">How people use it</h3>
         <div class="roadmap-stories">
         <article class="story-card" id="story-grace">
           <h3><a href="/blog/three-letters-to-a-cardiologist.html" data-i18n="story1Title">Three letters to a cardiologist</a></h3>
@@ -305,7 +311,7 @@
           </article>
           <article class="invite-card">
             <h3 data-i18n="inviteFundRole">Donors and grant organisations</h3>
-            <p data-i18n="inviteFundText">Funding goes to hardening, independent clinical validation and the next public pilots. With no licence fee, the same grant reaches more clinics; each clinic pays only for its own server.</p>
+            <p data-i18n="inviteFundText">Funding goes to hardening, independent clinical validation and the next pilots. With no licence fee, the same grant reaches more clinics; each clinic pays only for its own server.</p>
             <div class="invite-links">
               <a href="#contact" data-i18n="inviteContact">Contact</a>
             </div>
@@ -315,8 +321,8 @@
     </section>
 
     <section class="contact-section public-wrap" id="contact">
-      <h2 data-i18n="contactTitle">Contact</h2>
-      <p data-i18n="contactText">For an installation, a pilot or funding, write to the project lead on WhatsApp or by email. Bugs and code questions go to GitHub.</p>
+      <h2 data-i18n="contactTitle">Let’s talk</h2>
+      <p data-i18n="contactText">Tell us which manual work delays care in your hospital or clinic. For an installation, a pilot or funding, write to the project lead on WhatsApp or by email. Bugs and code questions go to GitHub.</p>
       <ul class="contact-links">
         <li><a href="https://wa.me/13023574305" rel="noopener"><img src="/web/icons/whatsapp.svg?v=1" alt="" width="24" height="24">WhatsApp +1 302 357 4305</a></li>
         <li><a href="mailto:iboyko8@gmail.com"><img src="/web/icons/gmail.svg?v=1" alt="" width="24" height="24">iboyko8@gmail.com</a></li>
@@ -329,7 +335,7 @@
   <script src="/web/public-footer.js?v=1115"></script>
   <script src="/web/i18n-extra.js?v=1115"></script>
   <script src="/web/landing.js?v=1115"></script>
-  <script src="/web/connectors.js?v=1115"></script>
+  <script src="/web/connectors.js?v=1201a"></script>
   <script src="/web/market-positioning.js?v=1115"></script>
   <script src="/web/lib/photo-zoom.js?v=1"></script>
   <script src="/web/public-theme.js?v=1115"></script>
